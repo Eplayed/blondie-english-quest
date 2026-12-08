@@ -1,0 +1,127 @@
+{
+  "id": "ep05",
+  "order": 5,
+  "bvid": "BV18HnA67Eo7",
+  "videoTitle": "广州正在消失的美食，为什么没人吃了？",
+  "publishDate": "10月21日",
+  "duration": "20:43",
+  "city": "广州·老街寻味",
+  "badgeIcon": "🥟",
+  "themeTag": "聊变迁 · 发表观点 · 文化传承",
+  "summary": "穿梭广州西关老街，学会如何用英语聊传统手艺、社会变化、表达个人观点与怀旧情绪。",
+  "words": [
+    {
+      "id": "ep05-w1",
+      "phrase": "dying out",
+      "phonetic": "/ˈdaɪɪŋ aʊt/",
+      "meaning": "正在逐渐消失 / 失传",
+      "exampleEn": "It's heartbreaking to see these traditional crafts dying out.",
+      "exampleZh": "看到这些传统手艺正在失传，真的挺让人难过的。",
+      "tip": "聊老建筑、方言、老字号美食时必备的高级表达。"
+    },
+    {
+      "id": "ep05-w2",
+      "phrase": "back in the day",
+      "phonetic": "/bæk ɪn ðə deɪ/",
+      "meaning": "当年 / 以前那会儿",
+      "exampleEn": "Back in the day, every corner had a handmade pastry shop.",
+      "exampleZh": "以前那会儿，每个街角都有手工糕点铺。",
+      "tip": "怀旧开场白神器，比 in the past 地道得多。"
+    },
+    {
+      "id": "ep05-w3",
+      "phrase": "labor-intensive",
+      "phonetic": "/ˈleɪbər ɪnˈtensɪv/",
+      "meaning": "非常耗费人工和心血的",
+      "exampleEn": "Making this from scratch is way too labor-intensive.",
+      "exampleZh": "从零手工做这个实在太耗费工夫了。",
+      "tip": "解释“为什么年轻人不愿意学老手艺”的精准词汇。"
+    },
+    {
+      "id": "ep05-w4",
+      "phrase": "made from scratch",
+      "phonetic": "/meɪd frʌm skrætʃ/",
+      "meaning": "从零纯手工制作（不用预制菜）",
+      "exampleEn": "Everything in this tiny shop is still made from scratch.",
+      "exampleZh": "这家小店里的每样东西依然是从零手工做的。",
+      "tip": "老外超级看重 made from scratch，聊美食必会！"
+    },
+    {
+      "id": "ep05-w5",
+      "phrase": "worth preserving",
+      "phonetic": "/wɜːrθ prɪˈzɜːrvɪŋ/",
+      "meaning": "值得被保留和传承的",
+      "exampleEn": "These old recipes are definitely worth preserving.",
+      "exampleZh": "这些老配方绝对值得被好好传承下去。",
+      "tip": "发表观点、做总结升华时超有分量。"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "ep05-s1",
+      "en": "Back in the day, this street was packed with family-run snack shops.",
+      "zh": "以前那会儿，这条街上挤满了家族经营的小吃店。",
+      "liaisonTip": "Back_in 连读；packed_with 连读，语速平稳带怀旧感。",
+      "startSec": 140,
+      "durationSec": 3.8,
+      "keywords": ["Back in the day", "family-run"]
+    },
+    {
+      "id": "ep05-s2",
+      "en": "The main reason it's dying out is that it's just too labor-intensive.",
+      "zh": "它正在失传的主要原因就是实在太耗费人工心血了。",
+      "liaisonTip": "dying_out_is 连读；that 在从句里弱读成 /ðət/。",
+      "startSec": 360,
+      "durationSec": 4.1,
+      "keywords": ["dying out", "labor-intensive"]
+    },
+    {
+      "id": "ep05-s3",
+      "en": "You can actually taste the difference when something is made from scratch.",
+      "zh": "东西是不是纯手工现做的，你真的一口就能尝出区别。",
+      "liaisonTip": "something_is 连读；made from 里的 d 轻化。",
+      "startSec": 580,
+      "durationSec": 4.0,
+      "keywords": ["taste the difference", "made from scratch"]
+    },
+    {
+      "id": "ep05-s4",
+      "en": "Even though times are changing, this food culture is truly worth preserving.",
+      "zh": "尽管时代在变，这种饮食文化真的值得被传承下去。",
+      "liaisonTip": "Even though 放句首引出转折；times_are 连读。",
+      "startSec": 910,
+      "durationSec": 4.1,
+      "keywords": ["times are changing", "worth preserving"]
+    }
+  ],
+  "rpg": [
+    {
+      "id": "ep05-r1",
+      "sceneDesc": "你们在广州一家老字号吃完点心，朋友好奇为什么现在很难找到这种手艺了。",
+      "speaker": "Friend",
+      "avatar": "📸",
+      "promptEn": "This tastes unreal! Why aren't more places making it anymore?",
+      "promptZh": "这味道绝了！为什么现在没几家店做了？",
+      "options": [
+        {
+          "textEn": "Because it's made from scratch and super labor-intensive, so it's slowly dying out.",
+          "textZh": "因为得从零手工做、太费工夫了，所以正在慢慢失传。",
+          "isBest": true,
+          "feedback": "深度对话无压力！连用三个核心词块，逻辑清晰像母语者。"
+        },
+        {
+          "textEn": "Because young people are lazy and don't like cooking.",
+          "textZh": "因为年轻人太懒了不喜欢做饭。",
+          "isBest": false,
+          "feedback": "这样说太片面啦，从工艺成本（labor-intensive）解释更客观地道。"
+        },
+        {
+          "textEn": "Maybe nobody likes eating traditional food today.",
+          "textZh": "可能现在没人喜欢吃传统食物吧。",
+          "isBest": false,
+          "feedback": "其实大家还是爱吃的，主要难点在于制作耗时费力。"
+        }
+      ]
+    }
+  ]
+}

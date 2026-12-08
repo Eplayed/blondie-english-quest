@@ -1,0 +1,155 @@
+{
+  "id": "ep02",
+  "order": 2,
+  "bvid": "BV18myozkEQS",
+  "videoTitle": "对不起贵州，芒市的美食让我彻底变心了！",
+  "publishDate": "11月24日",
+  "duration": "21:35",
+  "city": "芒市·热带夜市",
+  "badgeIcon": "🥭",
+  "themeTag": "表达惊艳 · 对比评价 · 夜市觅食",
+  "summary": "漫步云南芒市街头夜市，学会用地道英文花式夸赞美食、做对比评价，以及表达“彻底被圈粉”。",
+  "words": [
+    {
+      "id": "ep02-w1",
+      "phrase": "blown away",
+      "phonetic": "/bloʊn əˈweɪ/",
+      "meaning": "被彻底惊艳到 / 震撼到",
+      "exampleEn": "I was completely blown away by the flavor here.",
+      "exampleZh": "我彻底被这里的味道惊艳到了。",
+      "tip": "比 very good / delicious 高级一百倍的夸赞神词！"
+    },
+    {
+      "id": "ep02-w2",
+      "phrase": "win someone over",
+      "phonetic": "/wɪn ˈsʌmwʌn ˈoʊvər/",
+      "meaning": "彻底征服某人 / 让某人变心爱上",
+      "exampleEn": "Mangshi's street food totally won me over.",
+      "exampleZh": "芒市的街头小吃彻底把我拿下了。",
+      "tip": "用来表达“本来没抱期待，结果彻底爱上”最贴切。"
+    },
+    {
+      "id": "ep02-w3",
+      "phrase": "hands down",
+      "phonetic": "/hændz daʊn/",
+      "meaning": "毫无疑问 / 绝对第一",
+      "exampleEn": "This is hands down the best night market I've been to.",
+      "exampleZh": "这毫无疑问是我去过最棒的夜市。",
+      "tip": "放在形容词最高级前，语气瞬间拉满。"
+    },
+    {
+      "id": "ep02-w4",
+      "phrase": "packed with flavor",
+      "phonetic": "/pækt wɪð ˈfleɪvər/",
+      "meaning": "风味十足 / 满口香气",
+      "exampleEn": "Every single bite is packed with fresh tropical flavor.",
+      "exampleZh": "每一口都充满了新鲜的热带风味。",
+      "tip": "形容菜肴味道浓郁、层次丰富时特别好用。"
+    },
+    {
+      "id": "ep02-w5",
+      "phrase": "spoil for choice",
+      "phonetic": "/spɔɪlt fɔːr tʃɔɪs/",
+      "meaning": "选择多到挑花眼",
+      "exampleEn": "We are seriously spoiled for choice at this market.",
+      "exampleZh": "在这个市场里我们真的挑花眼了。",
+      "tip": "澳式和英式英语里超爱用的地道表达！"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "ep02-s1",
+      "en": "I was completely blown away by how fresh everything tasted.",
+      "zh": "每样东西吃起来都新鲜到让我彻底惊艳。",
+      "liaisonTip": "blown_away 连读；by how 过渡自然，重音在 blown 和 fresh。",
+      "startSec": 120,
+      "durationSec": 3.5,
+      "keywords": ["completely blown away", "how fresh"]
+    },
+    {
+      "id": "ep02-s2",
+      "en": "Sorry Guizhou, but Mangshi has totally won me over.",
+      "zh": "对不起贵州，芒市已经彻底把我圈粉了。",
+      "liaisonTip": "has 弱读为 /həz/；won_me_over 连读流畅不停顿。",
+      "startSec": 310,
+      "durationSec": 3.1,
+      "keywords": ["totally won me over"]
+    },
+    {
+      "id": "ep02-s3",
+      "en": "This is hands down one of the best street food spots in China.",
+      "zh": "这毫无疑问是中国最棒的街头美食圣地之一。",
+      "liaisonTip": "one_of_the 连读成 /wʌnəvðə/；street food 里的 t 失爆。",
+      "startSec": 540,
+      "durationSec": 3.7,
+      "keywords": ["hands down", "street food spots"]
+    },
+    {
+      "id": "ep02-s4",
+      "en": "Every single dish here is packed with tangy and smoky flavors.",
+      "zh": "这里每一道菜都充满了酸爽和炭火熏香的风味。",
+      "liaisonTip": "packed_with 连读；tangy and smoky 中 and 弱读为 /ən/。",
+      "startSec": 725,
+      "durationSec": 3.9,
+      "keywords": ["packed with", "tangy and smoky"]
+    }
+  ],
+  "rpg": [
+    {
+      "id": "ep02-r1",
+      "sceneDesc": "你和外国朋友刚逛进一个超热闹的夜市，两边全是不重样的特色小吃摊。",
+      "speaker": "Friend",
+      "avatar": "🎒",
+      "promptEn": "Whoa, there are like a hundred stalls here! What should we get first?",
+      "promptZh": "哇，这里起码有一百家摊位！我们先买什么？",
+      "options": [
+        {
+          "textEn": "We're seriously spoiled for choice! Let's start with the grilled skewers.",
+          "textZh": "真的挑花眼了！我们先从烤串开始吧。",
+          "isBest": true,
+          "feedback": "超地道！spoiled for choice 完美精准表达“挑花眼”。"
+        },
+        {
+          "textEn": "There are too many choices and I feel confused.",
+          "textZh": "选择太多了我感觉很困惑。",
+          "isBest": false,
+          "feedback": "有点像抱怨而不是兴奋感，spoiled for choice 更带开心语气。"
+        },
+        {
+          "textEn": "I don't know, maybe we should go back to the hotel.",
+          "textZh": "不知道，要不回酒店吧。",
+          "isBest": false,
+          "feedback": "来都来了，怎么能回酒店呢哈哈！"
+        }
+      ]
+    },
+    {
+      "id": "ep02-r2",
+      "sceneDesc": "朋友吃完一口特色拌芒果，问你觉得味道怎么样。",
+      "speaker": "Amy",
+      "avatar": "👱‍♀️",
+      "promptEn": "Be honest—does it live up to the hype?",
+      "promptZh": "说实话，它真有传闻中那么好吃吗？",
+      "options": [
+        {
+          "textEn": "100%! I'm completely blown away—it's hands down my favorite so far.",
+          "textZh": "百分百名不虚传！我彻底惊艳到了，绝对是目前最爱。",
+          "isBest": true,
+          "feedback": "完美连招！blown away + hands down 一出口就是流利母语感。"
+        },
+        {
+          "textEn": "Yes, it is very delicious and very good taste.",
+          "textZh": "是的，非常好吃，味道非常好。",
+          "isBest": false,
+          "feedback": "太基础啦，试试用 blown away 和 hands down 让表达升级！"
+        },
+        {
+          "textEn": "It is okay, just like a normal fruit.",
+          "textZh": "还行吧，就像普通水果。",
+          "isBest": false,
+          "feedback": "如果真的很惊艳，大胆夸出来！"
+        }
+      ]
+    }
+  ]
+}

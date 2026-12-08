@@ -1,0 +1,155 @@
+{
+  "id": "ep01",
+  "order": 1,
+  "bvid": "BV1gb1rzeEFW",
+  "videoTitle": "澳洲一家挑战中国顶级辣椒！一滴就受不了？",
+  "publishDate": "12月2日",
+  "duration": "16:05",
+  "city": "云南·辣味试炼",
+  "badgeIcon": "🌶️",
+  "themeTag": "感官形容 · 夸张反应 · 家庭互怼",
+  "summary": "跟着 Amy 和澳洲爸妈挑战中国顶级魔鬼辣椒，掌握表达辣度、惊呼反应、互相打趣的高频日常口语。",
+  "words": [
+    {
+      "id": "ep01-w1",
+      "phrase": "handle the heat",
+      "phonetic": "/ˈhændl ðə hiːt/",
+      "meaning": "扛得住辣 / 经得起考验",
+      "exampleEn": "Let's see if my dad can handle the heat today.",
+      "exampleZh": "看看我老爸今天能不能扛得住这辣度。",
+      "tip": "既可以指吃辣能力，也常用来比喻“扛得住压力”。"
+    },
+    {
+      "id": "ep01-w2",
+      "phrase": "kick in",
+      "phonetic": "/kɪk ɪn/",
+      "meaning": "（后劲、辣味、药效等）开始发作",
+      "exampleEn": "Wait a second, the spice is really starting to kick in now!",
+      "exampleZh": "等一下，这辣味的后劲现在真的上来了！",
+      "tip": "描述咖啡提神、辣椒上头、药效起作用时极其地道。"
+    },
+    {
+      "id": "ep01-w3",
+      "phrase": "not even close",
+      "phonetic": "/nɒt ˈiːvn kloʊs/",
+      "meaning": "差远了 / 根本没法比",
+      "exampleEn": "You think that's spicy? Not even close!",
+      "exampleZh": "你觉得那个算辣？差远了！",
+      "tip": "日常反驳、开玩笑时超级好用的短句。"
+    },
+    {
+      "id": "ep01-w4",
+      "phrase": "watery eyes",
+      "phonetic": "/ˈwɔːtəri aɪz/",
+      "meaning": "眼泪汪汪（被辣哭或吹风）",
+      "exampleEn": "One tiny drop and I already have watery eyes.",
+      "exampleZh": "就一小滴，我眼睛已经辣得泪汪汪了。",
+      "tip": "也可以说 My eyes are watering。"
+    },
+    {
+      "id": "ep01-w5",
+      "phrase": "brave enough to",
+      "phonetic": "/breɪv ɪˈnʌf tuː/",
+      "meaning": "够胆去尝试……",
+      "exampleEn": "Who's brave enough to go first?",
+      "exampleZh": "谁够胆第一个上？",
+      "tip": "和朋友聚餐、玩游戏起哄时脱口而出。"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "ep01-s1",
+      "en": "Let's see if my Aussie parents can actually handle the heat.",
+      "zh": "来看看我澳洲爸妈到底能不能扛得住这辣度。",
+      "liaisonTip": "see_if 连读；can 在句中弱读为 /kən/；handle the heat 注意重音落在 heat。",
+      "startSec": 45,
+      "durationSec": 3.4,
+      "keywords": ["Aussie parents", "handle the heat"]
+    },
+    {
+      "id": "ep01-s2",
+      "en": "At first it tastes fine, and then the spice really kicks in.",
+      "zh": "一开始尝着还行，然后那股辣劲就彻底上来了。",
+      "liaisonTip": "At first 里的 t 不完全爆破；kicks_in 连读为 /kɪksɪn/。",
+      "startSec": 210,
+      "durationSec": 3.6,
+      "keywords": ["tastes fine", "really kicks in"]
+    },
+    {
+      "id": "ep01-s3",
+      "en": "Honestly, just one tiny drop was enough to make my eyes water.",
+      "zh": "说实话，就小小一滴就已经把我辣得直飙眼泪了。",
+      "liaisonTip": "drop_was 顺滑衔接；enough_to 连读，to 弱读成 /tə/。",
+      "startSec": 385,
+      "durationSec": 3.8,
+      "keywords": ["one tiny drop", "eyes water"]
+    },
+    {
+      "id": "ep01-s4",
+      "en": "Don't drink water, grab some milk or yogurt right away!",
+      "zh": "别喝水，快拿点牛奶或者酸奶解辣！",
+      "liaisonTip": "Don't drink 里的 t 吞音；right_away 连读为 /raɪtəˈweɪ/。",
+      "startSec": 520,
+      "durationSec": 3.2,
+      "keywords": ["grab some milk", "right away"]
+    }
+  ],
+  "rpg": [
+    {
+      "id": "ep01-r1",
+      "sceneDesc": "你带外国朋友吃川菜，他刚蘸了一小口蘸水，觉得好像不怎么辣。",
+      "speaker": "Aussie Dad",
+      "avatar": "🧔",
+      "promptEn": "Wait, that's it? It's actually pretty mild!",
+      "promptZh": "等等，就这？其实还挺温和的嘛！",
+      "options": [
+        {
+          "textEn": "Give it five seconds—the spice is about to kick in!",
+          "textZh": "等五秒钟，辣劲马上就要上头了！",
+          "isBest": true,
+          "feedback": "地道满分！Give it five seconds + kick in 极其自然。"
+        },
+        {
+          "textEn": "Please wait, the spicy taste will come very late.",
+          "textZh": "请等待，辣的味道会来得很晚。",
+          "isBest": false,
+          "feedback": "意思能懂，但偏中式直译，用 kick in 更像母语者。"
+        },
+        {
+          "textEn": "You should eat ten more chilies now.",
+          "textZh": "你现在应该再吃十个辣椒。",
+          "isBest": false,
+          "feedback": "太狠了哈哈，先提醒他辣味有后劲会更贴合语境。"
+        }
+      ]
+    },
+    {
+      "id": "ep01-r2",
+      "sceneDesc": "朋友被辣得满脸通红，伸手去拿桌上的冰水。",
+      "speaker": "Amy",
+      "avatar": "👱‍♀️",
+      "promptEn": "Oh no, my mouth is on fire! Pass me that water!",
+      "promptZh": "完了，我嘴里着火了！快把水递给我！",
+      "options": [
+        {
+          "textEn": "Water won't help—grab some milk right away!",
+          "textZh": "喝水不管用，赶紧喝点牛奶！",
+          "isBest": true,
+          "feedback": "反应超快！Won't help + grab some milk 非常口语化。"
+        },
+        {
+          "textEn": "Do not drink water because capsaicin dissolves in fat.",
+          "textZh": "不要喝水因为辣椒素溶于脂肪。",
+          "isBest": false,
+          "feedback": "太像科普论文啦，日常救急直接说 Water won't help 更自然！"
+        },
+        {
+          "textEn": "Are you brave enough to drink hot soup?",
+          "textZh": "你敢喝热汤吗？",
+          "isBest": false,
+          "feedback": "火上浇油啦，还是赶紧递牛奶吧！"
+        }
+      ]
+    }
+  ]
+}

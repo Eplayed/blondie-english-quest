@@ -1,0 +1,127 @@
+{
+  "id": "ep04",
+  "order": 4,
+  "bvid": "BV1TjxD6RELv",
+  "videoTitle": "带澳洲爸妈吃最最最正宗的云南过桥米线！",
+  "publishDate": "11月4日",
+  "duration": "19:42",
+  "city": "蒙自·米线课堂",
+  "badgeIcon": "🍜",
+  "themeTag": "讲解步骤 · 形容口感 · 款待家人",
+  "summary": "用英文清晰讲解“过桥米线先放肉还是先放菜”的步骤流程，学会介绍中国美食背后的小故事与口感。",
+  "words": [
+    {
+      "id": "ep04-w1",
+      "phrase": "piping hot",
+      "phonetic": "/ˈpaɪpɪŋ hɒt/",
+      "meaning": "滚烫的 / 热气腾腾刚出锅的",
+      "exampleEn": "Be careful, this broth is piping hot!",
+      "exampleZh": "小心点，这碗高汤滚烫着呢！",
+      "tip": "形容刚端上桌的热汤、热茶、烤饼时绝配。"
+    },
+    {
+      "id": "ep04-w2",
+      "phrase": "toss it in",
+      "phonetic": "/tɒs ɪt ɪn/",
+      "meaning": "（顺手）放进去 / 倒进去",
+      "exampleEn": "First off, you toss in the raw meat so it cooks right away.",
+      "exampleZh": "首先，把生肉片放进去，这样它马上就烫熟了。",
+      "tip": "比 put it into 更生动，厨房和吃火锅高频词。"
+    },
+    {
+      "id": "ep04-w3",
+      "phrase": "the real deal",
+      "phonetic": "/ðə rɪəl diːl/",
+      "meaning": "货真价实的正宗货",
+      "exampleEn": "You can tell this place is the real deal.",
+      "exampleZh": "一看就知道这家店是真·正宗老字号。",
+      "tip": "夸一家馆子、一款产品特别正宗时必用！"
+    },
+    {
+      "id": "ep04-w4",
+      "phrase": "soak up",
+      "phonetic": "/soʊk ʌp/",
+      "meaning": "吸满（汤汁、味道）",
+      "exampleEn": "The rice noodles soak up all that rich chicken broth.",
+      "exampleZh": "米线吸满了浓郁的鸡汤鲜味。",
+      "tip": "形容面条、油条、面包吸饱汤汁特别形象。"
+    },
+    {
+      "id": "ep04-w5",
+      "phrase": "first off",
+      "phonetic": "/fɜːrst ɒf/",
+      "meaning": "首先 / 第一步",
+      "exampleEn": "First off, don't touch the bowl—it's boiling.",
+      "exampleZh": "首先，千万别碰碗边，烫得要命。",
+      "tip": "口语讲步骤时比 firstly 更自然顺口。"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "ep04-s1",
+      "en": "First off, the oil layer on top keeps the broth piping hot.",
+      "zh": "首先，表面那层油能把汤锁得滚烫滚烫的。",
+      "liaisonTip": "First_off 连读；layer_on 连读；keeps the 流畅衔接。",
+      "startSec": 150,
+      "durationSec": 3.7,
+      "keywords": ["First off", "piping hot"]
+    },
+    {
+      "id": "ep04-s2",
+      "en": "You toss in the raw meat first, then the veggies, and finally the noodles.",
+      "zh": "先放生肉，再放蔬菜，最后再下米线。",
+      "liaisonTip": "toss_in 连读；and 弱读成 /ən/，语调前升后降有节奏感。",
+      "startSec": 265,
+      "durationSec": 4.2,
+      "keywords": ["toss in", "raw meat", "finally"]
+    },
+    {
+      "id": "ep04-s3",
+      "en": "The noodles are super silky and soak up all that rich flavor.",
+      "zh": "米线特别顺滑，把浓郁的汤鲜全吸进去了。",
+      "liaisonTip": "soak_up_all 三词连读为 /soʊkʌpɔːl/。",
+      "startSec": 490,
+      "durationSec": 3.6,
+      "keywords": ["super silky", "soak up"]
+    },
+    {
+      "id": "ep04-s4",
+      "en": "Coming all the way to Mengzi for the real deal was totally worth it.",
+      "zh": "专程跑到蒙自吃这一口最正宗的，简直太值了。",
+      "liaisonTip": "all the way 表示“大老远专程”；worth_it 连读为 /wɜːrθɪt/。",
+      "startSec": 710,
+      "durationSec": 3.8,
+      "keywords": ["the real deal", "totally worth it"]
+    }
+  ],
+  "rpg": [
+    {
+      "id": "ep04-r1",
+      "sceneDesc": "一大碗过桥米线和十几个小碟配菜端上桌，朋友不知道该怎么下手。",
+      "speaker": "Aussie Mum",
+      "avatar": "👩",
+      "promptEn": "Oh wow, look at all these tiny plates! Do I just dump everything in at once?",
+      "promptZh": "天哪，这么多小碟子！我是直接全部倒进去吗？",
+      "options": [
+        {
+          "textEn": "First off, be careful—it's piping hot! Toss in the raw meat first, then veggies, and noodles last.",
+          "textZh": "首先小心烫！先下生肉，再放蔬菜，最后放米线。",
+          "isBest": true,
+          "feedback": "条理清晰又自然！First off + piping hot + Toss in 一步到位。"
+        },
+        {
+          "textEn": "No, please follow the correct order of meat, vegetable, and rice noodle.",
+          "textZh": "不，请按照肉、菜、米线的正确顺序。",
+          "isBest": false,
+          "feedback": "稍微有点像说明书语气，加上动词 toss in 会更鲜活。"
+        },
+        {
+          "textEn": "Yes, put everything together and wait ten minutes.",
+          "textZh": "对，全倒进去等十分钟。",
+          "isBest": false,
+          "feedback": "等十分钟米线都坨啦，先放生肉烫熟才正宗！"
+        }
+      ]
+    }
+  ]
+}

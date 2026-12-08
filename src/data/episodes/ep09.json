@@ -1,0 +1,127 @@
+{
+  "id": "ep09",
+  "order": 9,
+  "bvid": "BV1seYV6AELD",
+  "videoTitle": "凌晨3点，为什么几万人都在爬泰山？！",
+  "publishDate": "9月11日",
+  "duration": "23:17",
+  "city": "泰安·夜爬泰山",
+  "badgeIcon": "⛰️",
+  "themeTag": "旅行挑战 · 体力疲惫 · 坚持与震撼",
+  "summary": "爆款近 300 万播放！凌晨三点夜爬泰山看日出，掌握旅行规划、形容累到腿软、互相打气与赞叹美景的口语。",
+  "words": [
+    {
+      "id": "ep09-w1",
+      "phrase": "pull an all-nighter",
+      "phonetic": "/pʊl ən ɔːl ˈnaɪtər/",
+      "meaning": "通宵熬夜（不睡觉）",
+      "exampleEn": "Thousands of hikers are pulling an all-nighter to catch the sunrise.",
+      "exampleZh": "成千上万的登山客通宵熬夜就为了看日出。",
+      "tip": "熬夜赶作业、加班、夜爬泰山都能用！"
+    },
+    {
+      "id": "ep09-w2",
+      "phrase": "legs are like jelly",
+      "phonetic": "/leɡz ɑːr laɪk ˈdʒeli/",
+      "meaning": "双腿软得像果冻一样（累麻了）",
+      "exampleEn": "After six thousand stairs, my legs are literally like jelly.",
+      "exampleZh": "爬完六千级台阶，我的腿简直软得像果冻。",
+      "tip": "比 my legs are very tired 生动有趣十倍！"
+    },
+    {
+      "id": "ep09-w3",
+      "phrase": "catch my breath",
+      "phonetic": "/kætʃ maɪ breθ/",
+      "meaning": "喘口气 / 歇一下缓过来",
+      "exampleEn": "Give me a minute—I really need to catch my breath.",
+      "exampleZh": "给我一分钟，我真得停下来喘口气。",
+      "tip": "运动、爬山、赶地铁时超级实用。"
+    },
+    {
+      "id": "ep09-w4",
+      "phrase": "push through",
+      "phonetic": "/pʊʃ θruː/",
+      "meaning": "咬牙坚持到底 / 挺过去",
+      "exampleEn": "Everyone around us is cheering, which helps us push through.",
+      "exampleZh": "周围每个人都在互相打气，帮我们咬牙坚持了下来。",
+      "tip": "鼓励朋友或自己坚持目标时超燃的短语！"
+    },
+    {
+      "id": "ep09-w5",
+      "phrase": "worth every single step",
+      "phonetic": "/wɜːrθ ˈevri ˈsɪŋɡl step/",
+      "meaning": "每一步的辛苦都值了",
+      "exampleEn": "Seeing the sun break through the clouds is worth every single step.",
+      "exampleZh": "看到太阳破云而出的那一刻，每一步都值了。",
+      "tip": "旅行和奋斗类话题的绝佳金句！"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "ep09-s1",
+      "en": "It's three in the morning and thousands of people are pulling an all-nighter here.",
+      "zh": "现在是凌晨三点，几万人都在这里通宵夜爬。",
+      "liaisonTip": "three_in 连读；pulling_an_all-nighter 顺滑连读。",
+      "startSec": 80,
+      "durationSec": 4.2,
+      "keywords": ["three in the morning", "pulling an all-nighter"]
+    },
+    {
+      "id": "ep09-s2",
+      "en": "Hold on, let me pause for a second and catch my breath.",
+      "zh": "等等，让我停下来一秒喘口气。",
+      "liaisonTip": "Hold_on 连读；for_a_second 弱读为 /fərəˈsekənd/。",
+      "startSec": 420,
+      "durationSec": 3.4,
+      "keywords": ["pause for a second", "catch my breath"]
+    },
+    {
+      "id": "ep09-s3",
+      "en": "My legs feel like jelly, yet the energy of the crowd keeps me pushing through.",
+      "zh": "我腿都软成面条了，但人群的热情推着我一路咬牙坚持。",
+      "liaisonTip": "legs feel like 流畅衔接；pushing through 注意 th 咬舌音。",
+      "startSec": 760,
+      "durationSec": 4.3,
+      "keywords": ["like jelly", "pushing through"]
+    },
+    {
+      "id": "ep09-s4",
+      "en": "The moment the sunrise lights up the sky, it's worth every single step.",
+      "zh": "当日出点亮天空的那一瞬间，每一步的辛苦都值了。",
+      "liaisonTip": "lights_up 连读；worth_every 连读。",
+      "startSec": 1150,
+      "durationSec": 4.0,
+      "keywords": ["lights up the sky", "worth every single step"]
+    }
+  ],
+  "rpg": [
+    {
+      "id": "ep09-r1",
+      "sceneDesc": "爬到十八盘半山腰，朋友累得坐台阶上想放弃了，你鼓励他坚持登顶看日出。",
+      "speaker": "Exhausted Friend",
+      "avatar": "🥵",
+      "promptEn": "I can't do this anymore... my legs are completely gone!",
+      "promptZh": "我真爬不动了……我的腿已经废了！",
+      "options": [
+        {
+          "textEn": "Take a minute to catch your breath, then let's push through! The sunrise will be worth every single step.",
+          "textZh": "先歇一分钟喘口气，然后咱咬牙冲上去！看到日出每一步都值了。",
+          "isBest": true,
+          "feedback": "太暖太燃了！三个核心词块无缝衔接，像电影主角台词！"
+        },
+        {
+          "textEn": "No, you must stand up and walk faster now.",
+          "textZh": "不行，你现在必须站起来走快点。",
+          "isBest": false,
+          "feedback": "太严厉啦，先让他 catch his breath 会更体贴自然。"
+        },
+        {
+          "textEn": "Okay, let's sleep on the stairs until tomorrow.",
+          "textZh": "好吧，那我们在台阶上睡到明天吧。",
+          "isBest": false,
+          "feedback": "山顶凌晨风大可别睡台阶上呀哈哈！"
+        }
+      ]
+    }
+  ]
+}

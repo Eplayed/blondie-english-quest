@@ -1,0 +1,127 @@
+{
+  "id": "ep08",
+  "order": 8,
+  "bvid": "BV1uqeq6GENY",
+  "videoTitle": "在恩施吃饭也太夸张了！免费小菜多到摆不下",
+  "publishDate": "9月21日",
+  "duration": "17:57",
+  "city": "恩施·土家待客",
+  "badgeIcon": "🥗",
+  "themeTag": "餐厅互动 · 赞叹慷慨 · 表达夸张",
+  "summary": "体验恩施土家菜“免费小菜铺满整张桌”的震撼场面，学会表达热情好客、免费赠送与餐厅点菜沟通。",
+  "words": [
+    {
+      "id": "ep08-w1",
+      "phrase": "on the house",
+      "phonetic": "/ɒn ðə haʊs/",
+      "meaning": "店家免费赠送的 / 算店家的",
+      "exampleEn": "Wait, all twelve of these side dishes are on the house?!",
+      "exampleZh": "等等，这十二道小菜全都是免费送的？！",
+      "tip": "餐厅最常用的地道短语，比 for free 更有生活气息！"
+    },
+    {
+      "id": "ep08-w2",
+      "phrase": "run out of room",
+      "phonetic": "/rʌn aʊt əv ruːm/",
+      "meaning": "没地方摆了 / 空间不够用了",
+      "exampleEn": "We're literally running out of room on the table!",
+      "exampleZh": "桌子上简直快摆不下了！",
+      "tip": "也可以说 I have no room left for dessert（我吃撑了装不下甜点了）。"
+    },
+    {
+      "id": "ep08-w3",
+      "phrase": "warm hospitality",
+      "phonetic": "/wɔːrm ˌhɒspɪˈtæləti/",
+      "meaning": "热情好客的待客之道",
+      "exampleEn": "I'm blown away by the warm hospitality in Enshi.",
+      "exampleZh": "恩施人热情好客的劲儿真的让我太感动了。",
+      "tip": "聊旅行体验、夸当地人热情时必用高分词。"
+    },
+    {
+      "id": "ep08-w4",
+      "phrase": "over the top",
+      "phonetic": "/ˈoʊvər ðə tɒp/",
+      "meaning": "太夸张了 / 丰盛到极致",
+      "exampleEn": "This spread of side dishes is completely over the top!",
+      "exampleZh": "这一桌小菜阵仗也太夸张了吧！",
+      "tip": "spread 在餐饮语境里指“满满一桌丰盛菜肴”。"
+    },
+    {
+      "id": "ep08-w5",
+      "phrase": "leave hungry",
+      "phonetic": "/liːv ˈhʌŋɡri/",
+      "meaning": "饿着肚子离开（常用于否定句）",
+      "exampleEn": "There's no way anyone could leave this place hungry.",
+      "exampleZh": "绝对不可能有人饿着肚子走出这家店。",
+      "tip": "There's no way...（绝不可能……）极其地道！"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "ep08-s1",
+      "en": "I can't believe all of these tasty side dishes are completely on the house.",
+      "zh": "简直不敢相信这么多好吃的小菜全都是免费送的。",
+      "liaisonTip": "all_of 连读；dishes_are 连读为 /ˈdɪʃɪzɑːr/。",
+      "startSec": 130,
+      "durationSec": 4.0,
+      "keywords": ["side dishes", "on the house"]
+    },
+    {
+      "id": "ep08-s2",
+      "en": "Seriously, we're running out of room on the table before the mains even arrive.",
+      "zh": "说真的，主菜还没上呢，桌子就已经快摆不下了。",
+      "liaisonTip": "out_of 连读成 /aʊtəv/；mains 指主菜（main dishes）。",
+      "startSec": 280,
+      "durationSec": 4.2,
+      "keywords": ["running out of room", "mains"]
+    },
+    {
+      "id": "ep08-s3",
+      "en": "The generous portions really show the warm hospitality of the locals.",
+      "zh": "这么实在的分量真的体现了当地人的热情好客。",
+      "liaisonTip": "of the locals 中 of 弱读成 /əv/。",
+      "startSec": 510,
+      "durationSec": 3.8,
+      "keywords": ["generous portions", "warm hospitality"]
+    },
+    {
+      "id": "ep08-s4",
+      "en": "Trust me, there's no way you're leaving this restaurant hungry.",
+      "zh": "相信我，你绝对不可能饿着肚子走出这家餐馆。",
+      "liaisonTip": "Trust me 口语高频开场；there's no way 流畅连读。",
+      "startSec": 740,
+      "durationSec": 3.5,
+      "keywords": ["Trust me", "leaving", "hungry"]
+    }
+  ],
+  "rpg": [
+    {
+      "id": "ep08-r1",
+      "sceneDesc": "服务员端来八盘免费泡菜和花生米，朋友以为点错菜了，急忙想提醒店家。",
+      "speaker": "Friend",
+      "avatar": "😮",
+      "promptEn": "Hold on! We didn't order all of these! Should we tell the waiter?",
+      "promptZh": "等一下！这些我们都没点呀！要不要跟服务员说一声？",
+      "options": [
+        {
+          "textEn": "Relax, they're all on the house! That's just how warm the hospitality is here.",
+          "textZh": "放轻松，这些全是免费送的！这里的人就是这么热情好客。",
+          "isBest": true,
+          "feedback": "完美化解误会！Relax + on the house + hospitality 非常地道。"
+        },
+        {
+          "textEn": "Don't worry, you don't need to pay money for small vegetables.",
+          "textZh": "别担心，小蔬菜不用付钱。",
+          "isBest": false,
+          "feedback": "小菜是 side dishes，免费赠送说 on the house 更专业哦！"
+        },
+        {
+          "textEn": "Let's eat quickly before they notice.",
+          "textZh": "趁他们没发现赶紧吃吧。",
+          "isBest": false,
+          "feedback": "哈哈那可不行，其实本来就是老板送的！"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "ep03",
+  "order": 3,
+  "bvid": "BV1Zzsv6fE8b",
+  "videoTitle": "带澳洲爸妈来云南，结果他们逼我吃虫子？！",
+  "publishDate": "11月20日",
+  "duration": "18:10",
+  "city": "云南·奇遇餐桌",
+  "badgeIcon": "🪲",
+  "themeTag": "劝说拒绝 · 克服心理障碍 · 跨文化趣事",
+  "summary": "云南特色竹虫与蜂蛹挑战！学习如何自然地表达犹豫、婉拒、互相起哄，以及“意料之外还不错”。",
+  "words": [
+    {
+      "id": "ep03-w1",
+      "phrase": "chicken out",
+      "phonetic": "/ˈtʃɪkɪn aʊt/",
+      "meaning": "临阵退缩 / 怂了",
+      "exampleEn": "Come on, don't chicken out at the last second!",
+      "exampleZh": "拜托，别在最后一秒怂了呀！",
+      "tip": "朋友间互相调侃、起哄必会的地道短语。"
+    },
+    {
+      "id": "ep03-w2",
+      "phrase": "get past the mental block",
+      "phonetic": "/ɡet pɑːst ðə ˈmentl blɒk/",
+      "meaning": "跨过心理那道坎",
+      "exampleEn": "Once you get past the mental block, it's actually crunchy.",
+      "exampleZh": "只要跨过心理那道坎，它其实脆脆的。",
+      "tip": "尝试奇特食物或挑战新事物时的绝佳表达。"
+    },
+    {
+      "id": "ep03-w3",
+      "phrase": "surprisingly good",
+      "phonetic": "/sərˈpraɪzɪŋli ɡʊd/",
+      "meaning": "意外地好吃 / 出乎意料地不错",
+      "exampleEn": "Okay, I hate to admit it, but this is surprisingly good.",
+      "exampleZh": "好吧，虽然不太想承认，但这玩意意外地挺好吃。",
+      "tip": "搭配 I hate to admit it（我真不想承认）喜剧效果满分。"
+    },
+    {
+      "id": "ep03-w4",
+      "phrase": "talk someone into",
+      "phonetic": "/tɔːk ˈsʌmwʌn ˈɪntuː/",
+      "meaning": "说服某人做某事 / 忽悠某人入坑",
+      "exampleEn": "How did my parents talk me into eating bugs?",
+      "exampleZh": "我爸妈到底是怎么把我忽悠着吃虫子的？",
+      "tip": "反义短语是 talk someone out of（劝阻某人别做）。"
+    },
+    {
+      "id": "ep03-w5",
+      "phrase": "when in Rome",
+      "phonetic": "/wen ɪn roʊm/",
+      "meaning": "入乡随俗（来都来了）",
+      "exampleEn": "Well, when in Rome—let's give it a try!",
+      "exampleZh": "好吧，既来之则安之，咱就尝一口！",
+      "tip": "全称 When in Rome, do as the Romans do，日常只说前半句就够了。"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "ep03-s1",
+      "en": "I can't believe my parents actually talked me into trying this.",
+      "zh": "真不敢相信我爸妈居然把我忽悠着来尝这个。",
+      "liaisonTip": "talked_me_into 连读，talked 的 ed 发 /t/ 且轻读。",
+      "startSec": 180,
+      "durationSec": 3.5,
+      "keywords": ["talked me into", "trying this"]
+    },
+    {
+      "id": "ep03-s2",
+      "en": "If you can get past the mental block, it just tastes like crispy chips.",
+      "zh": "只要你能跨过心理那道坎，它吃起来就像酥脆的薯片。",
+      "liaisonTip": "get past 里的 t 吞音；tastes_like 连读。",
+      "startSec": 430,
+      "durationSec": 4.0,
+      "keywords": ["mental block", "crispy chips"]
+    },
+    {
+      "id": "ep03-s3",
+      "en": "No way I'm going to chicken out in front of my mum and dad.",
+      "zh": "我才不可能在老爸老妈面前认怂呢。",
+      "liaisonTip": "going to 口语常缩读为 gonna；chicken_out 连读；in front_of 连读。",
+      "startSec": 510,
+      "durationSec": 3.4,
+      "keywords": ["chicken out", "in front of"]
+    },
+    {
+      "id": "ep03-s4",
+      "en": "Honestly, I hate to admit it, but it's surprisingly good!",
+      "zh": "说真的，我虽然不太想承认，但这居然意外地挺香！",
+      "liaisonTip": "hate_to 合并一个 t；admit_it 连读成 /ədˈmɪtɪt/。",
+      "startSec": 640,
+      "durationSec": 3.3,
+      "keywords": ["hate to admit", "surprisingly good"]
+    }
+  ],
+  "rpg": [
+    {
+      "id": "ep03-r1",
+      "sceneDesc": "在云南餐馆里，你点了一盘炸竹虫，外国朋友盯着盘子有点发怵。",
+      "speaker": "Friend",
+      "avatar": "😳",
+      "promptEn": "Are you serious? Do people actually eat these?",
+      "promptZh": "你认真的吗？大家真的吃这个？",
+      "options": [
+        {
+          "textEn": "When in Rome! Once you get past the mental block, it's just crispy and nutty.",
+          "textZh": "入乡随俗嘛！跨过心理那道坎，它吃起来就又脆又香。",
+          "isBest": true,
+          "feedback": "太会劝人了！When in Rome + mental block 地道极了。"
+        },
+        {
+          "textEn": "Yes, it has very high protein and good nutrition.",
+          "textZh": "是的，它有很高的蛋白质和好营养。",
+          "isBest": false,
+          "feedback": "科普没错，但先缓解他的心理障碍、形容口感会更自然。"
+        },
+        {
+          "textEn": "Don't look at it, just swallow it fast.",
+          "textZh": "别看它，快吞下去。",
+          "isBest": false,
+          "feedback": "这听起来更吓人啦哈哈！"
+        }
+      ]
+    }
+  ]
+}

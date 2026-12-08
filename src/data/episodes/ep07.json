@@ -1,0 +1,127 @@
+{
+  "id": "ep07",
+  "order": 7,
+  "bvid": "BV1KKaB6vEgv",
+  "videoTitle": "我梦寐以求的完美早餐，就在恩施！",
+  "publishDate": "9月28日",
+  "duration": "14:09",
+  "city": "恩施·完美早餐",
+  "badgeIcon": "🫓",
+  "themeTag": "早餐点单 · 渴望与满足 · 清晨日常",
+  "summary": "走进恩施烟火气满满的清晨街头，学会如何表达馋虫大动、点单细节以及吃到心头好时的极致满足感。",
+  "words": [
+    {
+      "id": "ep07-w1",
+      "phrase": "hit the spot",
+      "phonetic": "/hɪt ðə spɒt/",
+      "meaning": "正中下怀 / 吃得太舒坦太对味了",
+      "exampleEn": "A crispy flatbread in the morning really hits the spot.",
+      "exampleZh": "大清早来一口酥脆烧饼，真是太舒坦太对味了。",
+      "tip": "吃完热汤、喝完冰可乐时最地道的一句赞叹！"
+    },
+    {
+      "id": "ep07-w2",
+      "phrase": "fresh out of the oven",
+      "phonetic": "/freʃ aʊt əv ði ˈʌvn/",
+      "meaning": "新鲜刚出炉的",
+      "exampleEn": "Nothing beats a flaky pancake fresh out of the oven.",
+      "exampleZh": "没有什么能比得上刚出炉的酥脆烧饼。",
+      "tip": "Nothing beats...（没什么比得上……）也是超好用的万能句型。"
+    },
+    {
+      "id": "ep07-w3",
+      "phrase": "craving for",
+      "phonetic": "/ˈkreɪvɪŋ fɔːr/",
+      "meaning": "馋得不行 / 特别想吃",
+      "exampleEn": "I've been craving something savory all week.",
+      "exampleZh": "我这一整周都特别馋咸香口的东西。",
+      "tip": "savory（咸香的）是描述中式早餐时高频核心词！"
+    },
+    {
+      "id": "ep07-w4",
+      "phrase": "crispy on the outside",
+      "phonetic": "/ˈkrɪspi ɒn ði ˈaʊtsaɪd/",
+      "meaning": "外酥里嫩（常接 soft/fluffy on the inside）",
+      "exampleEn": "It's golden and crispy on the outside, fluffy on the inside.",
+      "exampleZh": "它外表金黄酥脆，里面松软蓬松。",
+      "tip": "形容油条、锅盔、煎饺、生煎包的万能模板！"
+    },
+    {
+      "id": "ep07-w5",
+      "phrase": "set me up for the day",
+      "phonetic": "/set miː ʌp fɔːr ðə deɪ/",
+      "meaning": "让我一整天都元气满满",
+      "exampleEn": "A hearty breakfast like this sets me up for the whole day.",
+      "exampleZh": "这样一顿丰盛的早餐能让我一整天都能量满满。",
+      "tip": "hearty 表示“丰盛实在的”，用来夸早饭很地道。"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "ep07-s1",
+      "en": "Nothing beats a savory flatbread fresh out of the oven.",
+      "zh": "没有什么能比得上刚出炉的咸香烧饼。",
+      "liaisonTip": "fresh_out_of 三词连读为 /freʃaʊtəv/。",
+      "startSec": 95,
+      "durationSec": 3.4,
+      "keywords": ["Nothing beats", "fresh out of the oven"]
+    },
+    {
+      "id": "ep07-s2",
+      "en": "It's super crispy on the outside and soft and chewy on the inside.",
+      "zh": "它外皮超级酥脆，里面又软又有嚼劲。",
+      "liaisonTip": "crispy_on 连读；soft and chewy 中 and 弱读成 /ən/。",
+      "startSec": 250,
+      "durationSec": 3.9,
+      "keywords": ["crispy on the outside", "chewy on the inside"]
+    },
+    {
+      "id": "ep07-s3",
+      "en": "Oh man, that warm soy milk really hits the spot on a chilly morning.",
+      "zh": "天哪，微凉的早晨喝口热豆浆真是太舒坦了。",
+      "liaisonTip": "hits the spot 节奏明快；on_a 连读为 /ɒnə/。",
+      "startSec": 415,
+      "durationSec": 3.8,
+      "keywords": ["hits the spot", "chilly morning"]
+    },
+    {
+      "id": "ep07-s4",
+      "en": "This is honestly the dream breakfast I've been craving all week.",
+      "zh": "说真的，这就是我馋了一整周的梦中情早！",
+      "liaisonTip": "I've been 缩读成 /aɪvbɪn/；all week 流畅收尾。",
+      "startSec": 620,
+      "durationSec": 3.6,
+      "keywords": ["dream breakfast", "craving all week"]
+    }
+  ],
+  "rpg": [
+    {
+      "id": "ep07-r1",
+      "sceneDesc": "周末早上你请外国朋友吃刚出锅的恩施酱香饼配热豆浆，他咬下第一口。",
+      "speaker": "Amy",
+      "avatar": "☀️",
+      "promptEn": "Mmm! How do you describe this texture? It's crunchy yet soft!",
+      "promptZh": "嗯！这种口感该怎么形容呀？又脆又软！",
+      "options": [
+        {
+          "textEn": "Crispy on the outside, soft on the inside—fresh out of the oven really hits the spot!",
+          "textZh": "外酥里嫩，刚出炉的简直太对味了！",
+          "isBest": true,
+          "feedback": "太丝滑了！这句拿去夸任何中式早点都百试百灵。"
+        },
+        {
+          "textEn": "The outside is hard and the inside is wet.",
+          "textZh": "外面是硬的里面是湿的。",
+          "isBest": false,
+          "feedback": "hard 和 wet 听起来像不好吃，夸美食要用 crispy 和 soft/fluffy！"
+        },
+        {
+          "textEn": "Yes, it is a very famous Chinese pancake.",
+          "textZh": "对，这是非常有名的中国饼。",
+          "isBest": false,
+          "feedback": "没有正面回答她关于口感（texture）的问题哦。"
+        }
+      ]
+    }
+  ]
+}

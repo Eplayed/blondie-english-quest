@@ -1,0 +1,127 @@
+{
+  "id": "ep06",
+  "order": 6,
+  "bvid": "BV1LBpE6zE6H",
+  "videoTitle": "挑战中国最贵城市之一！70元能吃正经三餐吗？",
+  "publishDate": "10月12日",
+  "duration": "22:06",
+  "city": "深圳·70元生存战",
+  "badgeIcon": "💰",
+  "themeTag": "预算规划 · 性价比 · 日常三餐点单",
+  "summary": "在深圳挑战 70 元吃齐三顿正经饭，掌握谈价格、做预算、评价性价比与街头点餐的日常必备表达。",
+  "words": [
+    {
+      "id": "ep06-w1",
+      "phrase": "on a tight budget",
+      "phonetic": "/ɒn ə taɪt ˈbʌdʒɪt/",
+      "meaning": "预算很紧张 / 精打细算过日子",
+      "exampleEn": "Today we're eating in Shenzhen on a tight budget of 70 RMB.",
+      "exampleZh": "今天我们要在深圳用 70 块的紧张预算解决三餐。",
+      "tip": "旅行、购物、租房日常高频短语。"
+    },
+    {
+      "id": "ep06-w2",
+      "phrase": "bang for your buck",
+      "phonetic": "/bæŋ fɔːr jʊr bʌk/",
+      "meaning": "超高性价比 / 物超所值",
+      "exampleEn": "This lunch box gives you serious bang for your buck.",
+      "exampleZh": "这份盒饭性价比真的太高了。",
+      "tip": "想说“太划算了”时，比 cheap 好听一百倍！"
+    },
+    {
+      "id": "ep06-w3",
+      "phrase": "a proper meal",
+      "phonetic": "/ə ˈprɒpər miːl/",
+      "meaning": "一顿正经饭（有菜有肉不是凑合吃）",
+      "exampleEn": "I don't want snacks—I want a proper meal.",
+      "exampleZh": "我不想吃零食凑合，我想吃顿正经饭。",
+      "tip": "澳式和英式英语里高频词，proper 就是“像样、正经”。"
+    },
+    {
+      "id": "ep06-w4",
+      "phrase": "stretch a dollar",
+      "phonetic": "/stretʃ ə ˈdɒlər/",
+      "meaning": "把一分钱掰成两半花",
+      "exampleEn": "You'd be amazed how far you can stretch your money here.",
+      "exampleZh": "你会惊讶于在这里钱能花得多经用。",
+      "tip": "聊省钱、理财、穷游时的绝佳表达。"
+    },
+    {
+      "id": "ep06-w5",
+      "phrase": "what a steal",
+      "phonetic": "/wɒt ə stiːl/",
+      "meaning": "简直白捡 / 太便宜了",
+      "exampleEn": "Only 15 kuai for all this food? What a steal!",
+      "exampleZh": "这么多菜才 15 块钱？简直像白捡一样！",
+      "tip": "买到划算东西时脱口而出的感叹句。"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "ep06-s1",
+      "en": "Can you really get three proper meals on a tight budget in Shenzhen?",
+      "zh": "在深圳预算这么紧张的情况下，真的能吃上三顿正经饭吗？",
+      "liaisonTip": "Can you 常连读成 /kənjə/；on_a 连读为 /ɒnə/。",
+      "startSec": 65,
+      "durationSec": 3.8,
+      "keywords": ["three proper meals", "tight budget"]
+    },
+    {
+      "id": "ep06-s2",
+      "en": "For just fifteen yuan, this place gives you insane bang for your buck.",
+      "zh": "才 15 块钱，这家店的性价比简直逆天。",
+      "liaisonTip": "gives_you 连读；your 在句中弱读为 /jər/。",
+      "startSec": 340,
+      "durationSec": 3.7,
+      "keywords": ["fifteen yuan", "bang for your buck"]
+    },
+    {
+      "id": "ep06-s3",
+      "en": "We still have thirty kuai left for dinner, so we're in great shape.",
+      "zh": "晚饭我们还剩 30 块钱，局势一片大好。",
+      "liaisonTip": "in great shape 表示“状态极好/稳了”；have 弱读为 /həv/。",
+      "startSec": 690,
+      "durationSec": 3.6,
+      "keywords": ["thirty kuai left", "in great shape"]
+    },
+    {
+      "id": "ep06-s4",
+      "en": "Huge portions and fresh veggies for under twenty yuan—what a steal!",
+      "zh": "分量超大、蔬菜还新鲜，居然不到 20 块，简直白捡！",
+      "liaisonTip": "what_a 连读为 /wɒtə/，美音/澳音常闪音化。",
+      "startSec": 980,
+      "durationSec": 3.9,
+      "keywords": ["Huge portions", "what a steal"]
+    }
+  ],
+  "rpg": [
+    {
+      "id": "ep06-r1",
+      "sceneDesc": "你和朋友在深圳打工区找到一家 18 元两荤一素的快餐店，朋友惊呆了。",
+      "speaker": "Friend",
+      "avatar": "💼",
+      "promptEn": "Wait, all of this—rice, soup, and three dishes—is only 18 RMB?",
+      "promptZh": "等等，这一整份——米饭、汤、还有三个菜——才 18 块钱？",
+      "options": [
+        {
+          "textEn": "Right? What a steal! Total bang for your buck if you're on a tight budget.",
+          "textZh": "对吧？简直白捡！预算紧张的时候这性价比绝了。",
+          "isBest": true,
+          "feedback": "三连暴击！What a steal + bang for your buck + on a tight budget 太地道了。"
+        },
+        {
+          "textEn": "Yes, the price is very low and economical.",
+          "textZh": "是的，价格非常低廉且经济实惠。",
+          "isBest": false,
+          "feedback": "偏书面报告体，朋友聊天用 What a steal 更自然有情绪。"
+        },
+        {
+          "textEn": "It is not expensive, let's pay the bill.",
+          "textZh": "不贵，我们买单吧。",
+          "isBest": false,
+          "feedback": "太简短啦，多用刚学到的词块接话更显流利！"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "ep10",
+  "order": 10,
+  "bvid": "BV1SrtV6fEZd",
+  "videoTitle": "对不起山东，我不知道原来你这么好吃！",
+  "publishDate": "9月2日",
+  "duration": "20:05",
+  "city": "山东·真香收官",
+  "badgeIcon": "🥞",
+  "themeTag": "打破刻板印象 · 总结推荐 · 强力安利",
+  "summary": "十篇法则收官战！学会用英语反思自己此前的偏见、总结整趟旅程，并向朋友强力安利一个宝藏城市。",
+  "words": [
+    {
+      "id": "ep10-w1",
+      "phrase": "sleep on",
+      "phonetic": "/sliːp ɒn/",
+      "meaning": "低估 / 忽视某个宝藏（千万别错过）",
+      "exampleEn": "Seriously, do not sleep on Shandong cuisine!",
+      "exampleZh": "说真的，千万别低估和错过山东美食！",
+      "tip": "超潮超地道的现代口语，Don't sleep on X = 强烈安利 X！"
+    },
+    {
+      "id": "ep10-w2",
+      "phrase": "exceed expectations",
+      "phonetic": "/ɪkˈsiːd ˌekspekˈteɪʃnz/",
+      "meaning": "远超预期",
+      "exampleEn": "This trip totally exceeded all of my expectations.",
+      "exampleZh": "这趟旅行完全超出了我的所有预期。",
+      "tip": "旅行、电影、餐厅点评的万能高分短语。"
+    },
+    {
+      "id": "ep10-w3",
+      "phrase": "owe an apology",
+      "phonetic": "/oʊ ən əˈpɒlədʒi/",
+      "meaning": "欠……一个道歉（幽默表达“真香打脸”）",
+      "exampleEn": "I definitely owe Shandong a huge apology—I had no idea it was this good!",
+      "exampleZh": "我绝对欠山东一个大大的道歉——我以前居然不知道它这么好吃！",
+      "tip": "完美对应中文里的“对不起 XX，我以前错怪你了”！"
+    },
+    {
+      "id": "ep10-w4",
+      "phrase": "underrated gem",
+      "phonetic": "/ˌʌndəˈreɪtɪd dʒem/",
+      "meaning": "被严重低估的宝藏之地",
+      "exampleEn": "Shandong is easily the most underrated food gem I've visited.",
+      "exampleZh": "山东妥妥是我去过最被低估的美食宝藏地。",
+      "tip": "向外国朋友安利小众旅游城市必用词！"
+    },
+    {
+      "id": "ep10-w5",
+      "phrase": "top of my list",
+      "phonetic": "/tɒp əv maɪ lɪst/",
+      "meaning": "排在我的清单第一位",
+      "exampleEn": "Coming back here is already at the top of my list.",
+      "exampleZh": "再来这里玩已经排在我的清单第一位了。",
+      "tip": "表达极度推荐或强烈愿望时特别顺口。"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "ep10-s1",
+      "en": "I owe Shandong a huge apology—I had no idea the food was this good.",
+      "zh": "我欠山东一个大大的道歉，我真不知道这里的美食这么绝。",
+      "liaisonTip": "had no idea 是高频语块；was this good 重音放在 this 上表惊叹。",
+      "startSec": 90,
+      "durationSec": 4.0,
+      "keywords": ["owe", "apology", "had no idea"]
+    },
+    {
+      "id": "ep10-s2",
+      "en": "If you're planning a trip to China, please don't sleep on this underrated gem.",
+      "zh": "如果你打算来中国旅游，千万别错过这个被低估的宝藏地方。",
+      "liaisonTip": "sleep_on 连读；underrated 里的 t 可轻微闪音。",
+      "startSec": 460,
+      "durationSec": 4.1,
+      "keywords": ["don't sleep on", "underrated gem"]
+    },
+    {
+      "id": "ep10-s3",
+      "en": "From crispy pancakes to fresh seafood, everything totally exceeded my expectations.",
+      "zh": "从酥脆煎饼到生猛海鲜，每一样都远超我的预期。",
+      "liaisonTip": "From A to B 结构超适合做总结；exceeded 连读流畅。",
+      "startSec": 780,
+      "durationSec": 4.3,
+      "keywords": ["From", "exceeded my expectations"]
+    },
+    {
+      "id": "ep10-s4",
+      "en": "Coming back here with my family is definitely at the top of my list.",
+      "zh": "带家人再回来玩一趟，绝对排在我的清单第一位。",
+      "liaisonTip": "top_of 连读为 /tɒpəv/；definitely 读作 /ˈdefɪnətli/。",
+      "startSec": 1040,
+      "durationSec": 3.7,
+      "keywords": ["definitely", "top of my list"]
+    }
+  ],
+  "rpg": [
+    {
+      "id": "ep10-r1",
+      "sceneDesc": "你刚结束了十城美食英语之旅，外国同事问你下次去中国除了北京上海还推荐去哪。",
+      "speaker": "Colleague",
+      "avatar": "✈️",
+      "promptEn": "I've already been to Beijing and Shanghai. Where should I go next for amazing food?",
+      "promptZh": "我已经去过北京和上海了。下次想吃超棒的美食该去哪？",
+      "options": [
+        {
+          "textEn": "Don't sleep on Shandong or Yunnan! They're underrated gems and will totally exceed your expectations.",
+          "textZh": "千万别错过山东或云南！都是被低估的宝藏，绝对远超你的预期。",
+          "isBest": true,
+          "feedback": "毕业级流利表达！自然、热情、地道，已经完全脱离教科书味了！"
+        },
+        {
+          "textEn": "You can go to Shandong. Shandong has many foods.",
+          "textZh": "你可以去山东。山东有很多食物。",
+          "isBest": false,
+          "feedback": "有点太像入门教材了，大胆用上 sleep on 和 underrated gem！"
+        },
+        {
+          "textEn": "I think you should just visit Shanghai again.",
+          "textZh": "我觉得你还是再去一次上海吧。",
+          "isBest": false,
+          "feedback": "明明刚安利完山东和云南，快向他展现宝藏美食呀！"
+        }
+      ]
+    }
+  ]
+}
