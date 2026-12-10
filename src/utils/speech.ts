@@ -1,6 +1,41 @@
-// Speech synthesis (Aussie English preferred) + Speech Recognition + Accuracy scoring
+import { AUDIO_MANIFEST } from '../data/audioManifest';
 
-export function speakEnglish(
+// Universal mobile-proof speech player:
+// 1. Primary: Pre-generated authentic Australian neural MP3 files (works on iOS Safari, WeChat, Android, Desktop).
+// 2. Fallback: Mobile-hardened Web Speech API for custom-imported episodes without MP3 files.
+
+let sharedAudio: HTMLAudioElement | null = null;
+let activeEndCallback: (() => void) | null = null;
+let cachedVoices: SpeechSynthesisVoice[] = [];
+
+function normalizeAudioKey(text: string): string {
+  return text.trim().replace(/\s+/g, ' ');
+}
+
+function getSharedAudio(): HTMLAudioElement | null {
+  if (typeof window === 'undefined') return null;
+  if (!sharedAudio) {
+    const el = document.createElement('audio');
+    el.preload = 'auto';
+    el.setAttribute('playsinline', '');
+    el.setAttribute('webkit-playsinline', '');
+    sharedAudio = el;
+  }
+  return sharedAudio;
+}
+
+// Pre-warm speechSynthesis voices for custom episodes fallback
+if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+  const loadVoices = () => {
+    cachedVoices = window.speechSynthesis.getVoices() || [];
+  };
+  loadVoices();
+  if (typeof window.speechSynthesis.addEventListener === 'function') {
+    window.speechSynthesis.addEventListener('voiceschanged', loadVoices);
+  }
+}
+
+function speakWithBrowserTTS(
   text: string,
   rate = 1.0,
   onEnd?: () => void
@@ -10,34 +45,142 @@ export function speakEnglish(
     return;
   }
 
-  window.speechSynthesis.cancel();
-  const utter = new SpeechSynthesisUtterance(text);
-  utter.rate = rate;
-  utter.pitch = 1.02;
+  const synth = window.speechSynthesis;
+  const doSpeak = () => {
+    const utter = new SpeechSynthesisUtterance(text);
+    utter.rate = rate;
+    utter.pitch = 1.0;
 
-  const voices = window.speechSynthesis.getVoices();
-  const preferred =
-    voices.find((v) => /en-AU/i.test(v.lang) && /female|natasha|karen|catherine|google/i.test(v.name)) ||
-    voices.find((v) => /en-AU/i.test(v.lang)) ||
-    voices.find((v) => /en-GB/i.test(v.lang)) ||
-    voices.find((v) => /^en/i.test(v.lang));
+    const voices = cachedVoices.length ? cachedVoices : synth.getVoices();
+    const preferred =
+      voices.find(
+        (v) =>
+          /en-AU/i.test(v.lang) &&
+          /female|natasha|karen|catherine|google/i.test(v.name)
+      ) ||
+      voices.find((v) => /en-AU/i.test(v.lang)) ||
+      voices.find((v) => /en-GB/i.test(v.lang)) ||
+      voices.find((v) => /en-US/i.test(v.lang)) ||
+      voices.find((v) => /^en/i.test(v.lang));
 
-  if (preferred) {
-    utter.voice = preferred;
-    utter.lang = preferred.lang;
+    if (preferred) {
+      utter.voice = preferred;
+      utter.lang = preferred.lang;
+    } else {
+      // en-US has the widest fallback support on mobile Android/iOS
+      utter.lang = 'en-US';
+    }
+
+    utter.onend = () => onEnd?.();
+    utter.onerror = () => onEnd?.();
+
+    try {
+      synth.speak(utter);
+    } catch {
+      onEnd?.();
+    }
+  };
+
+  // Avoid iOS Safari silent-drop bug: only call cancel() if currently speaking/pending
+  if (synth.speaking || synth.pending) {
+    synth.cancel();
+    window.setTimeout(doSpeak, 60);
   } else {
-    utter.lang = 'en-AU';
+    doSpeak();
   }
-
-  utter.onend = () => onEnd?.();
-  utter.onerror = () => onEnd?.();
-  window.speechSynthesis.speak(utter);
 }
 
 export function stopSpeaking(): void {
-  if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-    window.speechSynthesis.cancel();
+  if (sharedAudio) {
+    try {
+      sharedAudio.pause();
+      sharedAudio.currentTime = 0;
+    } catch {}
+    sharedAudio.onended = null;
+    sharedAudio.onerror = null;
   }
+  activeEndCallback = null;
+
+  if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+    if (window.speechSynthesis.speaking || window.speechSynthesis.pending) {
+      window.speechSynthesis.cancel();
+    }
+  }
+}
+
+export function speakEnglish(
+  text: string,
+  rate = 1.0,
+  onEnd?: () => void
+): void {
+  const key = normalizeAudioKey(text);
+  const relPath = AUDIO_MANIFEST[key];
+  const audio = getSharedAudio();
+
+  // Stop any previous playback cleanly
+  if (sharedAudio) {
+    try {
+      sharedAudio.pause();
+    } catch {}
+    sharedAudio.onended = null;
+    sharedAudio.onerror = null;
+  }
+  activeEndCallback = onEnd ?? null;
+
+  if (relPath && audio) {
+    const baseHref =
+      window.location.pathname.endsWith('/') ||
+      window.location.pathname.endsWith('.html')
+        ? window.location.href
+        : `${window.location.origin}${window.location.pathname}/`;
+    const resolvedUrl = new URL(relPath, baseHref).href;
+    const clampedRate = Math.min(1.5, Math.max(0.5, rate));
+
+    const applyRate = () => {
+      try {
+        audio.defaultPlaybackRate = clampedRate;
+        audio.playbackRate = clampedRate;
+      } catch {}
+    };
+
+    // Must set src and invoke play() synchronously inside user click/tap gesture for iOS Safari & WeChat!
+    if (audio.src !== resolvedUrl) {
+      audio.src = resolvedUrl;
+    } else {
+      try {
+        audio.currentTime = 0;
+      } catch {}
+    }
+
+    applyRate();
+    audio.onloadedmetadata = applyRate;
+    audio.onplay = applyRate;
+
+    audio.onended = () => {
+      const cb = activeEndCallback;
+      activeEndCallback = null;
+      cb?.();
+    };
+
+    audio.onerror = () => {
+      const cb = activeEndCallback;
+      activeEndCallback = null;
+      speakWithBrowserTTS(text, rate, cb ?? undefined);
+    };
+
+    const playPromise = audio.play();
+    if (playPromise && typeof playPromise.catch === 'function') {
+      playPromise.catch(() => {
+        const cb = activeEndCallback;
+        activeEndCallback = null;
+        speakWithBrowserTTS(text, rate, cb ?? undefined);
+      });
+    }
+    return;
+  }
+
+  // Fallback for custom-imported episodes without pre-generated MP3
+  speakWithBrowserTTS(text, rate, onEnd);
 }
 
 export function normalizeWords(text: string): string[] {
