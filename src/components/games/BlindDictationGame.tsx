@@ -11,7 +11,7 @@ import {
 } from 'lucide-react';
 import { Episode } from '../../types';
 import { SeasonTheme } from '../../theme/seasons';
-import { computeWordAccuracy, normalizeWords, speakEnglish } from '../../utils/speech';
+import { computeOrderedWordAccuracy } from '../../utils/speech';
 import { useAppStore } from '../../store/useAppStore';
 
 interface Props {
@@ -42,14 +42,22 @@ export const BlindDictationGame: React.FC<Props> = ({
   const [checkedResult, setCheckedResult] = useState<{
     passed: boolean;
     score: number;
+    matchedTargetIndices?: Set<number>;
   } | null>(null);
+  const [revealAnswer, setRevealAnswer] = useState(false);
   const [savedWrong, setSavedWrong] = useState(false);
   const [allDone, setAllDone] = useState(false);
 
   const sentences = episode.sentences;
   const current = sentences[idx];
-  const targetTokens = useMemo(
-    () => (current ? normalizeWords(current.en) : []),
+  const normalizeTile = (w: string) =>
+    w
+      .toLowerCase()
+      .replace(/['’]/g, "'")
+      .replace(/[^a-z0-9'-]/g, '');
+
+  const targetTileTokens = useMemo(
+    () => (current ? current.en.split(/\s+/).map(normalizeTile) : []),
     [current]
   );
 
@@ -62,6 +70,7 @@ export const BlindDictationGame: React.FC<Props> = ({
     setPicked([]);
     setTypedText('');
     setCheckedResult(null);
+    setRevealAnswer(false);
     setShowHint(false);
     setSavedWrong(false);
   }, [idx, current]);
@@ -93,11 +102,19 @@ export const BlindDictationGame: React.FC<Props> = ({
     setPicked(nextPicked);
 
     if (nextPool.length === 0) {
-      const score = computeWordAccuracy(current.en, nextPicked.join(' '));
+      const pickedTokens = nextPicked.map(normalizeTile);
       const exactMatch =
-        normalizeWords(nextPicked.join(' ')).join(' ') === targetTokens.join(' ');
-      setCheckedResult({ passed: exactMatch || score >= 95, score });
-      if (exactMatch || score >= 95) {
+        pickedTokens.length === targetTileTokens.length &&
+        pickedTokens.every((t, i) => t === targetTileTokens[i]);
+      const posMatches = targetTileTokens.filter(
+        (t, i) => pickedTokens[i] === t
+      ).length;
+      const posScore =
+        targetTileTokens.length > 0
+          ? Math.round((posMatches / targetTileTokens.length) * 100)
+          : 0;
+      setCheckedResult({ passed: exactMatch, score: exactMatch ? 100 : posScore });
+      if (exactMatch) {
         addXp(25);
       }
     }
@@ -112,9 +129,12 @@ export const BlindDictationGame: React.FC<Props> = ({
   };
 
   const handleCheckTyping = () => {
-    const score = computeWordAccuracy(current.en, typedText);
-    const passed = score >= 85;
-    setCheckedResult({ passed, score });
+    const { score, matchedTargetIndices } = computeOrderedWordAccuracy(
+      current.en,
+      typedText
+    );
+    const passed = score >= 90;
+    setCheckedResult({ passed, score, matchedTargetIndices });
     if (passed) addXp(30);
   };
 
@@ -161,8 +181,8 @@ export const BlindDictationGame: React.FC<Props> = ({
     );
   }
 
-  // Word-by-word diff preview when checked in typing mode
-  const typedSet = new Set(normalizeWords(typedText));
+  // Ordered match indices for typing mode highlight
+  const matchedIndices = checkedResult?.matchedTargetIndices ?? new Set<number>();
 
   return (
     <div className="space-y-4 animate-pop-in">
@@ -275,18 +295,34 @@ export const BlindDictationGame: React.FC<Props> = ({
                 听完音频后，依次点击下方词砖拼出完整英文句子……
               </span>
             ) : (
-              picked.map((w, i) => (
-                <button
-                  key={`${w}-${i}`}
-                  onClick={() => handleRemoveTile(i)}
-                  className="px-3 py-1.5 rounded-xl text-xs sm:text-sm font-bold text-white cursor-pointer transition hover:opacity-85"
-                  style={{
-                    background: checkedResult?.passed ? '#10B981' : theme.primarySolid,
-                  }}
-                >
-                  {w}
-                </button>
-              ))
+              picked.map((w, i) => {
+                const tileToken = normalizeTile(w);
+                const isPosRight = tileToken === targetTileTokens[i];
+                const tileBg = checkedResult
+                  ? checkedResult.passed || isPosRight
+                    ? '#10B981'
+                    : '#EF4444'
+                  : theme.primarySolid;
+                return (
+                  <button
+                    key={`${w}-${i}`}
+                    onClick={() => handleRemoveTile(i)}
+                    className="px-3 py-1.5 rounded-xl text-xs sm:text-sm font-bold text-white cursor-pointer transition hover:opacity-85"
+                    style={{
+                      background: tileBg,
+                    }}
+                    title={
+                      checkedResult && !checkedResult.passed
+                        ? isPosRight
+                          ? '这个词位置正确'
+                          : '这个词位置不对，点击撤回调整'
+                        : '点击撤回此词'
+                    }
+                  >
+                    {w}
+                  </button>
+                );
+              })
             )}
           </div>
 
@@ -374,62 +410,94 @@ export const BlindDictationGame: React.FC<Props> = ({
                 style={{ color: checkedResult.passed ? '#10B981' : '#F59E0B' }}
               />
               {checkedResult.passed
-                ? `精准听出！（匹配度 ${checkedResult.score}%）`
-                : `接近了（匹配度 ${checkedResult.score}%），标黄处是你漏听的连读词：`}
+                ? `精准听出！（语序 100% 正确）`
+                : mode === 'tiles'
+                ? `语序有误（位置正确率 ${checkedResult.score}%）— 标红词砖位置不对，点击可撤回重排！`
+                : `接近了（按语序匹配度 ${checkedResult.score}%），标黄处是你漏听或顺序不对的词：`}
             </div>
-            <button
-              onClick={handleSaveWrong}
-              disabled={savedWrong}
-              className="px-2.5 py-1 rounded-xl text-xs font-semibold inline-flex items-center gap-1 cursor-pointer"
-              style={{ background: theme.chipBg, color: theme.text }}
-            >
-              <BookmarkPlus className="w-3.5 h-3.5" />
-              {savedWrong ? '已加入错题本' : '收进错题本'}
-            </button>
+            <div className="flex items-center gap-1.5">
+              {mode === 'tiles' && !checkedResult.passed && (
+                <button
+                  onClick={() => setRevealAnswer((r) => !r)}
+                  className="px-2.5 py-1 rounded-xl text-xs font-semibold cursor-pointer"
+                  style={{ background: theme.chipBg, color: theme.text }}
+                >
+                  {revealAnswer ? '隐藏答案' : '偷看正确语序'}
+                </button>
+              )}
+              <button
+                onClick={handleSaveWrong}
+                disabled={savedWrong}
+                className="px-2.5 py-1 rounded-xl text-xs font-semibold inline-flex items-center gap-1 cursor-pointer"
+                style={{ background: theme.chipBg, color: theme.text }}
+              >
+                <BookmarkPlus className="w-3.5 h-3.5" />
+                {savedWrong ? '已加入错题本' : '收进错题本'}
+              </button>
+            </div>
           </div>
 
-          {/* Highlighted reference sentence */}
-          <div className="text-sm font-semibold leading-relaxed" style={{ color: theme.text }}>
-            {mode === 'typing'
-              ? current.en.split(/\s+/).map((w, i) => {
-                  const clean = normalizeWords(w)[0] || '';
-                  const hit = typedSet.has(clean);
-                  return (
-                    <span
-                      key={i}
-                      className="mr-1.5 px-1 rounded"
-                      style={{
-                        background: hit ? 'transparent' : 'rgba(245, 158, 11, 0.35)',
-                      }}
-                    >
-                      {w}
-                    </span>
-                  );
-                })
-              : current.en}
-          </div>
-          <div className="text-xs" style={{ color: theme.muted }}>
-            中文：{current.zh}
-          </div>
-          <div
-            className="text-xs pt-2 border-t flex items-start gap-1.5"
-            style={{ borderColor: theme.glassBorder, color: theme.text }}
-          >
-            <Sparkles className="w-4 h-4 shrink-0 mt-0.5" style={{ color: theme.primarySolid }} />
-            <span>
-              <strong>连读/拆解小贴士：</strong>
-              {current.liaisonTip}
-            </span>
-          </div>
+          {/* Highlighted reference sentence (hidden in failed tile mode unless user reveals) */}
+          {(checkedResult.passed || mode === 'typing' || revealAnswer) && (
+            <>
+              <div className="text-sm font-semibold leading-relaxed" style={{ color: theme.text }}>
+                {mode === 'typing'
+                  ? current.en.split(/\s+/).map((w, i) => {
+                      const hit = matchedIndices.has(i);
+                      return (
+                        <span
+                          key={i}
+                          className="mr-1.5 px-1 rounded"
+                          style={{
+                            background: hit ? 'transparent' : 'rgba(245, 158, 11, 0.35)',
+                          }}
+                        >
+                          {w}
+                        </span>
+                      );
+                    })
+                  : current.en}
+              </div>
+              <div className="text-xs" style={{ color: theme.muted }}>
+                中文：{current.zh}
+              </div>
+              <div
+                className="text-xs pt-2 border-t flex items-start gap-1.5"
+                style={{ borderColor: theme.glassBorder, color: theme.text }}
+              >
+                <Sparkles className="w-4 h-4 shrink-0 mt-0.5" style={{ color: theme.primarySolid }} />
+                <span>
+                  <strong>连读/拆解小贴士：</strong>
+                  {current.liaisonTip}
+                </span>
+              </div>
+            </>
+          )}
 
-          <div className="flex justify-end pt-1">
-            <button
-              onClick={handleNext}
-              className="px-5 py-2 rounded-2xl text-xs sm:text-sm font-bold text-white cursor-pointer inline-flex items-center gap-1.5"
-              style={{ background: theme.primaryGradient }}
-            >
-              {idx + 1 < sentences.length ? '听下一句' : '完成盲听拆弹'} <ArrowRight className="w-4 h-4" />
-            </button>
+          <div className="flex justify-end gap-2 pt-1">
+            {mode === 'tiles' && !checkedResult.passed && (
+              <button
+                onClick={() => {
+                  setPool([...current.en.split(/\s+/)].sort(() => Math.random() - 0.5));
+                  setPicked([]);
+                  setCheckedResult(null);
+                  setRevealAnswer(false);
+                }}
+                className="px-4 py-2 rounded-2xl text-xs sm:text-sm font-bold cursor-pointer inline-flex items-center gap-1.5"
+                style={{ background: theme.chipBg, color: theme.text }}
+              >
+                <RotateCcw className="w-3.5 h-3.5" /> 重新拼这句
+              </button>
+            )}
+            {(checkedResult.passed || mode === 'typing' || revealAnswer) && (
+              <button
+                onClick={handleNext}
+                className="px-5 py-2 rounded-2xl text-xs sm:text-sm font-bold text-white cursor-pointer inline-flex items-center gap-1.5"
+                style={{ background: theme.primaryGradient }}
+              >
+                {idx + 1 < sentences.length ? '听下一句' : '完成盲听拆弹'} <ArrowRight className="w-4 h-4" />
+              </button>
+            )}
           </div>
         </div>
       )}

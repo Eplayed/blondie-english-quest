@@ -214,6 +214,55 @@ export function computeWordAccuracy(target: string, spoken: string): number {
   return Math.min(100, Math.round((matched / targetWords.length) * 100));
 }
 
+// Strict word-order matching using Longest Common Subsequence (for dictation & sentence ordering)
+export function computeOrderedWordAccuracy(
+  target: string,
+  input: string
+): { score: number; matchedTargetIndices: Set<number> } {
+  const a = normalizeWords(target);
+  const b = normalizeWords(input);
+  const m = a.length;
+  const n = b.length;
+  if (m === 0 || n === 0) {
+    return { score: 0, matchedTargetIndices: new Set() };
+  }
+
+  const dp: number[][] = Array.from({ length: m + 1 }, () =>
+    Array(n + 1).fill(0)
+  );
+  for (let i = 1; i <= m; i++) {
+    for (let j = 1; j <= n; j++) {
+      if (a[i - 1] === b[j - 1]) {
+        dp[i][j] = dp[i - 1][j - 1] + 1;
+      } else {
+        dp[i][j] = Math.max(dp[i - 1][j], dp[i][j - 1]);
+      }
+    }
+  }
+
+  // Backtrack to find which target word positions matched in order
+  const matchedTargetIndices = new Set<number>();
+  let i = m;
+  let j = n;
+  while (i > 0 && j > 0) {
+    if (a[i - 1] === b[j - 1]) {
+      matchedTargetIndices.add(i - 1);
+      i--;
+      j--;
+    } else if (dp[i - 1][j] >= dp[i][j - 1]) {
+      i--;
+    } else {
+      j--;
+    }
+  }
+
+  // Penalize extra stray words if user typed way more words than target
+  const lcsLen = dp[m][n];
+  const denom = Math.max(m, n);
+  const score = Math.min(100, Math.round((lcsLen / denom) * 100));
+  return { score, matchedTargetIndices };
+}
+
 export interface SpeechRecognitionLike {
   lang: string;
   continuous: boolean;
